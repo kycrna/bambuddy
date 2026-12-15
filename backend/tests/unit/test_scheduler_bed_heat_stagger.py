@@ -25,6 +25,7 @@ from backend.app.services import bed_heat_stagger as bhs
 from backend.app.services.print_scheduler import PrintScheduler
 
 P2S_L, X2D, A1_MINI, P2S_R = 1, 2, 3, 4
+PRINTER_MODELS = {P2S_L: "P2S", X2D: "X2D", A1_MINI: "A1 Mini", P2S_R: "P2S"}
 
 
 def _status(state="IDLE", bed=25.0, target=0.0):
@@ -72,12 +73,13 @@ async def ctx():
 
 async def _add(ctx, *, position, printer_id=None, target_model=None, scheduled_time=None):
     async with ctx.session_maker() as db:
+        sliced_for = target_model or PRINTER_MODELS.get(printer_id, "P2S")
         lib = LibraryFile(
             filename="job.gcode.3mf",
             file_path="/library/job.gcode.3mf",
             file_size=10,
             file_type="gcode.3mf",
-            file_metadata={"sliced_for_model": target_model or "P2S"},
+            file_metadata={"sliced_for_model": sliced_for},
         )
         db.add(lib)
         await db.flush()

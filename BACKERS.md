@@ -25,7 +25,6 @@ If you sponsor and your name isn't here within 48h, please write an email to mar
 - [@pwostran](https://github.com/pwostran)
 - [@Praxeis](https://github.com/Praxeis)
 - [@jmclaren7](https://github.com/jmclaren7)
-- [@RoBoT24-web](https://github.com/RoBoT24-web)
 - [@Rayvenhaus](https://github.com/Rayvenhaus)
 - [@TheUltimateC0der](https://github.com/TheUltimateC0der)
 - [@rstocks](https://github.com/rstocks)
@@ -74,6 +73,9 @@ If you sponsor and your name isn't here within 48h, please write an email to mar
 - [@NeighborGeek](https://github.com/NeighborGeek)
 - [@frantiseklorenc](https://github.com/frantiseklorenc)
 - [@jsstone88-oss](https://github.com/jsstone88-oss)
+- [@meffertf](https://github.com/meffertf)
+- [@schaukel](https://github.com/schaukel)
+- [@joachimdalen](https://github.com/joachimdalen)
 ---
 
 ## One-time and historical supporters
